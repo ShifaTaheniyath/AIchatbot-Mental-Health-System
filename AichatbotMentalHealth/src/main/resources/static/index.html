@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MindfulChat - Anonymous Mental Health Support</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="container">
+    <header>
+        <div class="logo">
+            <div class="logo-icon">🧠</div>
+            <h1>MindfulChat</h1>
+        </div>
+        <div class="status">Anonymous • Secure • 24/7</div>
+    </header>
+
+    <div class="chat-container">
+        <div id="chat-messages" class="chat-messages">
+            <div class="welcome-message">
+                <div class="welcome-text">
+                    <div>👋 Welcome! I'm here to listen.</div>
+                    <div style="font-size: 14px; opacity: 0.8; margin-top: 8px;">
+                        This chat is 100% anonymous. Share anything.
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="chat-input-container">
+            <input type="text" id="message-input" placeholder="What's on your mind today?..." maxlength="500">
+            <button id="send-btn" disabled>Send</button>
+        </div>
+    </div>
+
+    <div class="quick-actions">
+        <button id="help-btn" class="help-btn">🆘 Need Professional Help?</button>
+        <button id="clear-chat" class="clear-btn">🔄 New Conversation</button>
+    </div>
+</div>
+
+<div id="help-modal" class="modal">
+    <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2>Professional Help Resources</h2>
+        <div id="help-resources" class="help-resources"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
